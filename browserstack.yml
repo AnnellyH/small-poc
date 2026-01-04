@@ -1,0 +1,30 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+framework: testng
+
+platforms:
+  - deviceName: iPhone 15
+    platformVersion: 17.0
+    platformName: iOS
+    browserName: null
+    app: bs://YOUR_IOS_APP_ID_HERE
+    automationName: XCUITest
+
+  - deviceName: Google Pixel 8
+    platformVersion: 14.0
+    platformName: Android
+    browserName: null
+    app: bs://YOUR_ANDROID_APP_ID_HERE
+    automationName: UiAutomator2
+
+commonCapabilities:
+  "browserstack.debug": true
+  "browserstack.networkLogs": true
+  "browserstack.appiumLogs": true
+  "browserstack.console": "verbose"
+  "browserstack.geoLocation": "US"
+  "browserstack.video": true
+
+buildName: "Mobile Automation POC"
+projectName: "Geofence Testing"

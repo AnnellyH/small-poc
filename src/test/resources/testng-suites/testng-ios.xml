@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="iOS Geofence Tests" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="iOS Geofence Tests" preserve-order="true">
+        <classes>
+            <class name="com.automation.mobile.ios.IOSGeofenceEntryTest"/>
+            <class name="com.automation.mobile.ios.IOSGeofenceExitTest"/>
+        </classes>
+    </test>
+
+</suite>

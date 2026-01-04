@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Mobile Automation POC - All Tests" parallel="tests" thread-count="2" verbose="1">
+
+    <listeners>
+        <listener class-name="com.automation.listeners.TestListener"/>
+    </listeners>
+
+    <test name="iOS Geofence Tests" preserve-order="true">
+        <classes>
+            <class name="com.automation.mobile.ios.IOSGeofenceEntryTest"/>
+            <class name="com.automation.mobile.ios.IOSGeofenceExitTest"/>
+        </classes>
+    </test>
+
+    <test name="Android Geofence Tests" preserve-order="true">
+        <classes>
+            <class name="com.automation.mobile.android.AndroidGeofenceEntryTest"/>
+            <class name="com.automation.mobile.android.AndroidGeofenceExitTest"/>
+        </classes>
+    </test>
+
+    <test name="API Tests" preserve-order="true">
+        <classes>
+            <class name="com.automation.api.SimpleApiTest"/>
+        </classes>
+    </test>
+
+</suite>
